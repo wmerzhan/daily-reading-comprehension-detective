@@ -1,0 +1,5 @@
+{
+  "name": "Daily Reading Comprehension Detective",
+  "description": "An interactive web application that uses AI to generate daily Chinese reading comprehension exercises from an uploaded article image. It includes gamified training, detailed methodology guides, and a comprehensive quiz covering 10 core question types.",
+  "requestFramePermissions": []
+}

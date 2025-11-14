@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(if [ ! -d \"public/uploads\" ])",
+      "Bash(then mkdir -p public/uploads)",
+      "Bash(fi)",
+      "Bash(if [ ! -d \"public/data\" ])",
+      "Bash(then mkdir -p public/data)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
